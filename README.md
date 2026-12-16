@@ -130,13 +130,13 @@ My learning journey includes structured training and professional development pr
 <div align="center">
 
   <img
-    src="https://github-readme-stats.vercel.app/api?username=jbquaye&show_icons=true&theme=tokyonight&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api?username=jbquaye&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=21600"
     height="160"
     alt="GitHub statistics"
   />
 
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jbquaye&layout=compact&theme=tokyonight&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jbquaye&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=21600"
     height="160"
     alt="Most used languages"
   />
