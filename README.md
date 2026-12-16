@@ -126,30 +126,21 @@ My learning journey includes structured training and professional development pr
 ---
 
 <!-- GITHUB ANALYTICS -->
-## GitHub Analytics
 
-A snapshot of my open-source activity, coding journey, and repository contributions.
+## GitHub Statistics
 
 <div align="center">
 
   <img
-    src="https://github-readme-stats.vercel.app/api?username=jbquaye&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
-    height="165"
-    alt="Jefferson's GitHub statistics"
+    src="https://github-readme-stats.vercel.app/api?username=jbquaye&show_icons=true&theme=tokyonight&hide_border=true"
+    height="160"
+    alt="GitHub statistics"
   />
 
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jbquaye&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"
-    height="165"
-    alt="Most used programming languages"
-  />
-
-  <br/>
-
-  <img
-    src="https://streak-stats.demolab.com?user=jbquaye&theme=tokyonight&hide_border=true"
-    width="65%"
-    alt="GitHub contribution streak"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jbquaye&layout=compact&theme=tokyonight&hide_border=true"
+    height="160"
+    alt="Most used languages"
   />
 
 </div>
