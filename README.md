@@ -43,13 +43,7 @@
 <!-- ABOUT ME -->
 ## About Me
 
-I'm **Jefferson Bliss Quaye**, an aspiring Backend Developer with an interest in building reliable software systems and solving real-world problems through technology.
-
-By day, I work with financial records, maintaining **99% daily accuracy**. Beyond that, I'm developing the technical skills to build the systems that make data more useful, accessible, and reliable.
-
-I'm currently studying **IT at GCTU** and **Software Engineering through ALX**, while continuously strengthening my understanding of backend development, programming, and software engineering.
-
-I'm also passionate about knowledge sharing. Through the ALX AI Career Essentials programme, I had the opportunity to mentor fellow learners and support their learning journeys.
+I manage financial records with **99% accuracy** by day, and by night I'm learning to build the software behind them. I'm studying **IT at GCTU** and **Software Engineering at ALX**, and I mentored fellow learners in the ALX AI Career Essentials programme.
 
 **My interests include:**
 - Backend software development and API engineering.
