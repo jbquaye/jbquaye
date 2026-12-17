@@ -60,16 +60,8 @@ The technologies I'm learning, working with, and using to develop my engineering
 ### Programming & Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,mysql" alt="Python and MySQL" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,bash,git,github,vscode" alt="Python and MySQL" />
 </p>
-
-### Development & Version Control
-
-<p>
-  <img src="https://skillicons.dev/icons?i=bash,git,github,vscode" alt="Bash, Git, GitHub and Visual Studio Code" />
-</p>
-
-<!-- Add new technologies only as you learn and use them. -->
 
 ---
 
