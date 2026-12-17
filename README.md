@@ -114,14 +114,9 @@ The technologies I'm learning, working with, and using to develop my engineering
 
 ---
 
-<!-- PERSONAL MISSION -->
-## Beyond the Code
-
-My mission is to build technology that connects Africa, one disciplined day at a time.
-
 <div align="center">
 
-  <h3>Learn with intention. Build with discipline. Create with purpose.</h3>
+  <h3>Building technology that connects Africa.</h3>
 
   <p>
     <b>One disciplined day at a time. 🌍</b>
