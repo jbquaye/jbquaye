@@ -57,8 +57,6 @@ I manage financial records with **99% accuracy** by day, and by night I'm learni
 
 The technologies I'm learning, working with, and using to develop my engineering skills.
 
-### Programming & Databases
-
 <p>
   <img src="https://skillicons.dev/icons?i=python,mysql,bash,git,github,vscode" alt="Python and MySQL" />
 </p>
