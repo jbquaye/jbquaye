@@ -73,48 +73,17 @@ The technologies I'm learning, working with, and using to develop my engineering
 
 ---
 
-<!-- CURRENT FOCUS -->
-## What I'm Currently Working On
-
-I'm focused on becoming a stronger backend engineer through consistent learning and practical implementation.
-
-- Deepening my Python programming skills.
-- Developing backend applications and REST APIs.
-- Improving my understanding of databases and SQL.
-- Practising Git and collaborative development workflows.
-- Strengthening my software engineering fundamentals.
-
----
-
 <!-- CERTIFICATIONS -->
 ## Certifications & Professional Development
 
-My learning journey includes structured training and professional development programmes.
-
-### ALX
-
-| Certification / Programme | Credential |
-|:---|:---:|
-| **Software Engineering – Back-End Web Development** | [View Certificate](https://drive.google.com/file/d/17CoKIVNWxmFsF7-8YoVMPj1PkkeUFlbp/view?usp=sharing) |
-| **AI Career Essentials** | [View Certificate](https://drive.google.com/file/d/1KAtnYLmd7ByjDecj-7NNlOkE_6dzPAlV/view?usp=sharing) |
-| **Professional Foundations** | [View Certificate](https://drive.google.com/file/d/1bjWuzYGysJmTd1w3g8e3rWLUj2HDll6J/view?usp=sharing) |
-| **Founder Academy – 3-Day Bootcamp** | [View Certificate](https://drive.google.com/file/d/1JsaXDk1YOYsO_9tlMcDdiC0dIVMF620s/view?usp=sharing) |
-
-### Kaggle
-
-| Certification / Recognition | Credential |
-|:---|:---:|
-| **Kaggle Community Member** | [View Certificate](https://drive.google.com/file/d/1GJmD0Ixgd0CkV6eRzQwUWDbtjaU2cz1J/view?usp=sharing) |
-| **Intro to Programming** | [View Certificate](https://drive.google.com/file/d/1MKt8KIYhIaGB44aTwcbaYVyBqTzZd5gF/view?usp=sharing) |
-| **Python Coder** | [View Certificate](https://drive.google.com/file/d/1d47qIsPBEaybZSYum7n9RW39JujJ_BlW/view?usp=sharing) |
-
-### Other Professional Development
-
 | Organization | Certification / Programme | Credential |
 |:---|:---|:---:|
+| **ALX** | Software Engineering – Back-End Web Development | [View Certificate](https://drive.google.com/file/d/17CoKIVNWxmFsF7-8YoVMPj1PkkeUFlbp/view?usp=sharing) |
+| **ATF** | AI School – Phase 1 | [View Certificate](https://drive.google.com/file/d/1TJ_pGJCe0BpQq2AQimH9-0UuNkSIIJZV/view?usp=sharing) |
+| **ALX** | AI Career Essentials | [View Certificate](https://drive.google.com/file/d/1KAtnYLmd7ByjDecj-7NNlOkE_6dzPAlV/view?usp=sharing) |
 | **IBM** | AI Literacy | [View Certificate](https://drive.google.com/file/d/1b5eRPiOgBq98Riboztal9Hav5ijpRHgo/view?usp=sharing) |
 | **IBM** | Data Literacy | [View Certificate](https://drive.google.com/file/d/1SlRNv_UlBjmTwFQjrKmgPwcPC3288VqE/view?usp=sharing) |
-| **ATF** | AI School – Phase 1 | [View Certificate](https://drive.google.com/file/d/1TJ_pGJCe0BpQq2AQimH9-0UuNkSIIJZV/view?usp=sharing) |
+| **ALX** | Professional Foundations | [View Certificate](https://drive.google.com/file/d/1bjWuzYGysJmTd1w3g8e3rWLUj2HDll6J/view?usp=sharing) |
 
 ### Mentorship & Recognition
 
@@ -148,9 +117,7 @@ My learning journey includes structured training and professional development pr
 <!-- PERSONAL MISSION -->
 ## Beyond the Code
 
-I believe technology should do more than solve technical problems. It should create opportunities, connect people, and make everyday life better.
-
-My long-term ambition is to contribute to building technology that connects Africa and creates meaningful impact.
+My mission is to build technology that connects Africa, one disciplined day at a time.
 
 <div align="center">
 
